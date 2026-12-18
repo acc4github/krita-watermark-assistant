@@ -16,7 +16,7 @@ class WatermarkExtension(Extension):
 
     def createActions(self, window):
         action = window.createAction(
-            "watermark_plugin",
+            "watermark_assistant",
             "Watermark Assistant…",
             "tools/scripts"
         )
