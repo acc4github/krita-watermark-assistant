@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=watermark_assistant
+X-Python-2-Compatible=false
+Name=Watermark Assistant
+Comment=Add a watermark layer from text or image presets
