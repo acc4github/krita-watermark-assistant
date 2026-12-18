@@ -198,7 +198,7 @@ class WatermarkDialog(QDialog):
         self.preview_label.setMinimumSize(300, 300)
         self.preview_label.setAlignment(Qt.AlignCenter)
         self.preview_label.setMargin(0)
-        self.preview_label.setStyleSheet("border: 1px solid palette(mid); background: palette(base);")
+        self.preview_label.setStyleSheet("border: 1px solid palette(mid); background: palette(mid);")
         self.preview_label.setScaledContents(False)
         center.addWidget(self.preview_label, 1)
 
