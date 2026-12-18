@@ -35,7 +35,7 @@ Restart Krita and enable the plugin as above.
 
 ## Features
 
-- Text or image watermark (images are saved to the folder.
+- Text or image watermark (images are saved to the plugin folder and automatically deleted when they are no longer used by any preset).
 - Size, opacity, padding, blend mode, position
 - Text outline, underline, strikethrough
 - Live preview (budgeted for responsiveness) and zoom
