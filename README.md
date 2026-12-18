@@ -2,6 +2,9 @@
 
 A Krita Python plugin that adds a watermark as a paint layer from text or an image.
 
+<img width="780" height="895" alt="krita_vt4l9dlys8" src="https://github.com/user-attachments/assets/b75703aa-ba16-4cc5-a877-c834aaa488c5" />
+
+
 ## Requirements
 
 - Krita 5.x (Python 3)
